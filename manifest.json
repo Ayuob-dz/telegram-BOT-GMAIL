@@ -1,0 +1,19 @@
+{
+  "name": "GMAIL AYUOB ZALANI",
+  "short_name": "Ayuob Zalani",
+  "description": "منصة المهام الرقمية والمكافآت عبر Telegram",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f141c",
+  "theme_color": "#0f141c",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
