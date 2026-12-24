@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>السياسات والشروط | GMAIL AYUOB ZALANI</title>
+  <meta name="description" content="سياسة الخصوصية والشروط وإخلاء المسؤولية لمنصة GMAIL AYUOB ZALANI." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/legal.html" />
+  <link rel="icon" href="logo.jpg" type="image/jpeg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#0f141c; --surface:#161d28; --border:#273244;
+      --text:#f0f5fc; --muted:#9fadc4; --accent:#3b82f6;
+      --gold:#d9a441; --radius:14px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{
+      font-family:'Cairo','Inter',system-ui,sans-serif;
+      background:var(--bg); color:var(--text);
+      font-size:18px; line-height:1.9;
+    }
+    html[lang="fr"] body, html[lang="en"] body{font-family:'Inter','Cairo',system-ui,sans-serif}
+    a{color:#8ab4ff;text-decoration:none}
+    a:hover{text-decoration:underline}
+    img{display:block;max-width:100%}
+    button{font-family:inherit}
+
+    .container{width:min(900px,92%);margin-inline:auto}
+
+    .logo-circle{
+      width:44px;height:44px;border-radius:50%;object-fit:cover;
+      border:2px solid var(--gold);background:#0b1220;flex-shrink:0;
+    }
+
+    header{
+      position:sticky;top:0;z-index:50;
+      background:rgba(15,20,28,.94);backdrop-filter:blur(10px);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--text)}
+
+    .lang-switch{display:flex;gap:4px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:4px}
+    .lang-switch button{
+      border:0;background:transparent;color:var(--muted);
+      font-weight:700;font-size:.82rem;padding:6px 10px;border-radius:7px;cursor:pointer;
+    }
+    .lang-switch button.active{background:var(--accent);color:#fff}
+
+    .topbar{
+      display:flex;flex-wrap:wrap;gap:14px;align-items:center;
+      justify-content:space-between;padding:14px 0;
+    }
+    .home-link{font-weight:700;color:var(--muted)}
+    .home-link:hover{color:var(--text);text-decoration:none}
+
+    .quick{
+      display:flex;flex-wrap:wrap;gap:10px;padding:0 0 22px;
+    }
+    .quick a{
+      background:var(--surface);border:1px solid var(--border);
+      padding:8px 16px;border-radius:999px;font-weight:700;font-size:.95rem;color:var(--muted);
+    }
+    .quick a:hover{color:var(--text);text-decoration:none;border-color:var(--muted)}
+
+    main{padding:34px 0 70px}
+
+    .notice{
+      background:var(--surface);border:1px solid var(--border);
+      border-inline-start:4px solid var(--gold);
+      border-radius:12px;padding:20px 24px;margin-bottom:28px;
+      color:var(--muted);font-size:1rem;
+    }
+    .notice strong{color:var(--text)}
+
+    .doc{
+      background:var(--surface);border:1px solid var(--border);
+      border-radius:var(--radius);padding:30px 32px;margin-bottom:24px;
+    }
+    .doc h2{font-size:1.55rem;font-weight:800;margin-bottom:6px;line-height:1.4}
+    .doc .meta{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+    .doc ol{padding-inline-start:1.3em;display:grid;gap:14px}
+    .doc ol > li > strong{color:#fff}
+    .doc ul{margin-top:8px;padding-inline-start:1.2em;display:grid;gap:6px}
+    .doc p{margin-bottom:12px;color:var(--muted)}
+    .doc li{color:var(--muted)}
+    .doc strong{color:var(--text)}
+
+    footer{
+      border-top:1px solid var(--border);background:#0b1017;
+      padding:28px 0;color:var(--muted);font-size:.92rem;text-align:center;
+    }
+
+    @media(max-width:620px){
+      body{font-size:17px}
+      .doc{padding:22px 20px}
+      .brand span{display:none}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav">
+      <a href="index.html" class="brand">
+        <img src="logo.jpg" alt="Logo" class="logo-circle" />
+        <span>GMAIL AYUOB ZALANI</span>
+      </a>
+
+      <div class="lang-switch" aria-label="Language">
+        <button type="button" data-lang="ar" class="active">ع</button>
+        <button type="button" data-lang="fr">FR</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="topbar">
+      <a href="index.html" class="home-link" data-i18n="back_home">← العودة إلى الصفحة الرئيسية</a>
+    </div>
+
+    <nav class="quick">
+      <a href="#privacy" data-i18n="nav_privacy">سياسة الخصوصية</a>
+      <a href="#terms" data-i18n="nav_terms">الشروط والأحكام</a>
+      <a href="#disclaimer" data-i18n="nav_disclaimer">إخلاء المسؤولية</a>
+      <a href="#contact" data-i18n="nav_contact">التواصل</a>
+    </nav>
+
+    <div class="notice" data-i18n="subbot_notice"></div>
+
+    <section class="doc" id="privacy">
+      <h2 data-i18n="privacy_title">سياسة الخصوصية</h2>
+      <p class="meta" data-i18n="updated">آخر تحديث: ديسمبر 2026</p>
+      <div data-i18n="privacy_body"></div>
+    </section>
+
+    <section class="doc" id="terms">
+      <h2 data-i18n="terms_title">الشروط والأحكام</h2>
+      <p class="meta" data-i18n="updated2">آخر تحديث: ديسمبر 2026</p>
+      <div data-i18n="terms_body"></div>
+    </section>
+
+    <section class="doc" id="disclaimer">
+      <h2 data-i18n="disclaimer_title">إخلاء المسؤولية</h2>
+      <div data-i18n="disclaimer_body"></div>
+    </section>
+
+    <section class="doc" id="contact">
+      <h2 data-i18n="contact_title">التواصل</h2>
+      <div data-i18n="contact_body"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" data-i18n="footer_copy">© 2026 GMAIL AYUOB ZALANI — جميع الحقوق محفوظة.</div>
+  </footer>
+
+  <script>
+    const I18N = {
+      ar: {
+        back_home: "← العودة إلى الصفحة الرئيسية",
+        nav_privacy: "سياسة الخصوصية",
+        nav_terms: "الشروط والأحكام",
+        nav_disclaimer: "إخلاء المسؤولية",
+        nav_contact: "التواصل",
+        updated: "آخر تحديث: ديسمبر 2026",
+        updated2: "آخر تحديث: ديسمبر 2026",
+        subbot_notice:
+          "<strong>إشعار الارتباط:</strong> هذا البوت (Ayuob_zalani_bot) بوت فرعي تابع للبوت الرئيسي " +
+          "<a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a>، " +
+          "ويُدار لأغراض المهام الرقمية ومتابعة المكافآت والإحالات. المنصة مستقلة ولا تتبع Google أو Gmail أو Telegram.",
+        privacy_title: "سياسة الخصوصية",
+        privacy_body:
+          "<ol>" +
+          "<li><strong>من نحن:</strong> GMAIL AYUOB ZALANI منصة رقمية تعمل عبر بوت Telegram (Ayuob_zalani_bot)، وهو بوت فرعي تابع للبوت الرئيسي @GmaillxBot، ويُستخدم لأداء مهام رقمية ومتابعة المكافآت والإحالات.</li>" +
+          "<li><strong>البيانات التي نجمعها:</strong><ul>" +
+            "<li>معرّف Telegram (ID) واسم المستخدم واسم العرض.</li>" +
+            "<li>البيانات التي ترسلها عبر البوت لإنجاز المهام، مثل بيانات الحسابات المُنشأة أو المُسلّمة وإعداداتها.</li>" +
+            "<li>سجل المهام والرصيد (Balance / Hold) والإحالات وطلبات السحب.</li>" +
+            "<li>بيانات تقنية أساسية: اللغة المختارة، أوقات الاستخدام، سجلات الأخطاء.</li>" +
+          "</ul></li>" +
+          "<li><strong>أغراض الاستخدام:</strong> تشغيل الخدمة، مراجعة المهام، احتساب المكافآت، منع الاحتيال والتكرار، الدعم الفني، وتحسين الأمان.</li>" +
+          "<li><strong>المشاركة:</strong> قد تُشارك البيانات مع فريق البوت الرئيسي @GmaillxBot لتشغيل الخدمة والمراجعة، ومع الجهات التي تتطلبها طبيعة المهمة المُنجزة. لا نبيع البيانات الشخصية خارج نطاق الخدمة. قد نفصح عنها عند وجود طلب قانوني واجب.</li>" +
+          "<li><strong>الأمان:</strong> نطبق إجراءات معقولة لحماية البيانات، ولكن لا توجد وسيلة نقل أو تخزين آمنة بنسبة 100%.</li>" +
+          "<li><strong>الاحتفاظ:</strong> نحتفظ بالبيانات للمدة اللازمة لتقديم الخدمة وتسوية المكافآت ومنع الاحتيال، ثم نحذفها أو نجعلها غير قابلة للتحديد حيث ينطبق.</li>" +
+          "<li><strong>حقوقك:</strong> يمكنك طلب الاطلاع أو التصحيح أو الحذف عبر الدعم @AyuobZalani، وفق ما يسمح به القانون.</li>" +
+          "<li><strong>الأطفال:</strong> الخدمة غير موجهة لمن هم دون 18 سنة أو دون سن الرشد القانوني في بلدك.</li>" +
+          "<li><strong>ملفات تعريف الارتباط والتخزين المحلي:</strong> الموقع لا يستخدم تتبّعاً إعلانياً؛ وقد يستخدم التخزين المحلي لحفظ اللغة المختارة.</li>" +
+          "<li><strong>تغييرات السياسة:</strong> قد نحدّث هذه السياسة، ويُعد استمرار استخدام الخدمة موافقة على النسخة المحدثة.</li>" +
+          "<li><strong>التواصل:</strong> <a href='https://t.me/AyuobZalani' target='_blank' rel='noopener'>@AyuobZalani</a></li>" +
+          "</ol>",
+        terms_title: "الشروط والأحكام",
+        terms_body:
+          "<ol>" +
+          "<li><strong>القبول:</strong> باستخدامك البوت أو الموقع فإنك توافق على هذه الشروط وسياسة الخصوصية.</li>" +
+          "<li><strong>طبيعة الخدمة:</strong> الخدمة واجهة رقمية عبر Telegram لإنجاز مهام (منها تسجيل حسابات Gmail) ومتابعة المكافآت. البوت فرعي من البوت الرئيسي @GmaillxBot.</li>" +
+          "<li><strong>الاستقلالية:</strong> المنصة مستقلة ولا تتبع Google أو Gmail أو Telegram ولا تمثلها، وجميع العلامات التجارية ملك لأصحابها.</li>" +
+          "<li><strong>الأهلية:</strong> يجب أن تكون 18 سنة أو أكثر (أو سن الرشد القانوني)، وأن تستخدم حساب Telegram حقيقياً، وألا تنشئ حسابات متعددة للتحايل.</li>" +
+          "<li><strong>المهام والمكافآت:</strong> القيم المعروضة داخل البوت هي المرجع. الأمثلة ×10 (مثل 10 حسابات = 3$) توضيحية فقط. تخضع كل مهمة للمراجعة والقبول، والرصيد المعلق (Hold) يُعتمد بعد المراجعة (نحو 3 أيام). الحد الأدنى للسحب 0.20$ وفق شروط البوت. وقد تُرفض المهام غير المؤهلة أو المكررة.</li>" +
+          "<li><strong>الإحالات:</strong> نسبة الإحالة 5% وفق شروط البوت، ولا تُحتسب الإحالات الوهمية أو الذاتية أو المخالفة.</li>" +
+          "<li><strong>مسؤولية المستخدم:</strong> أنت وحدك مسؤول عن التزامك بشروط Google وTelegram والقوانين المعمول بها، وعن الحسابات التي تنشئها أو تسلّمها، وعن أي نتائج أو عقوبات تلحق بحساباتك أو بالحسابات المُنشأة، بما في ذلك تعليقها أو حظرها.</li>" +
+          "<li><strong>المحظور:</strong> الاحتيال، انتحال الشخصية، الإحالات الوهمية، الأتمتة المخالفة، انتهاك حقوق الآخرين، أو أي استخدام غير قانوني.</li>" +
+          "<li><strong>التعليق والإنهاء:</strong> يحق لنا تعليق أو إنهاء الحساب وإلغاء المكافآت غير المؤهلة عند الاشتباه بالمخالفة.</li>" +
+          "<li><strong>حدود المسؤولية:</strong> تُقدَّم الخدمة «كما هي» دون ضمانات. لا نضمن قبول أي مهمة أو تحقيق أرباح أو مواعيد سحب. إلى أقصى حد يسمح به القانون، لا نتحمل مسؤولية الأضرار غير المباشرة أو التبعية أو فقدان الأرباح الناتجة عن استخدام الخدمة أو عن قرارات Google أو Telegram. لا يستثني هذا البند ما لا يجوز استثناؤه قانوناً، مثل الغش أو الخطأ الجسيم أو المخالفات الآمرة.</li>" +
+          "<li><strong>التعديلات:</strong> قد نعدّل هذه الشروط، ويُعد استمرار الاستخدام موافقة على النسخة المحدثة.</li>" +
+          "<li><strong>القانون الواجب التطبيق:</strong> تخضع هذه الشروط لقانون بلد مالك الخدمة ومحل إقامته، مع مراعاة القواعد الآمرة.</li>" +
+          "</ol>",
+        disclaimer_title: "إخلاء المسؤولية",
+        disclaimer_body:
+          "<p>هذا البوت (Ayuob_zalani_bot) بوت فرعي تابع للبوت الرئيسي " +
+          "<a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a>، ويُدار لأغراض المهام الرقمية ومتابعة المكافآت.</p>" +
+          "<p>المنصة وسيط تقني ولا تتبع Google أو Gmail أو Telegram. المستخدم وحده مسؤول عن أي استخدام أو حساب أو محتوى، وعن الالتزام بشروط المنصات والقوانين.</p>" +
+          "<p>إلى أقصى حد يسمح به القانون، لا يتحمل مالك الموقع أو فريق البوت مسؤولية أي عقوبات أو حظر حسابات أو خسائر أو أضرار مباشرة أو غير مباشرة ناتجة عن استخدام المستخدم للخدمة، أو عن مخالفته للشروط، أو لسياسات Google أو Telegram. ولا يُفسَّر هذا البند كإعفاء من المسؤولية في الحالات التي لا يجيز القانون استثناءها.</p>",
+        contact_title: "التواصل",
+        contact_body:
+          "<p>للدعم والاستفسارات: <a href='https://t.me/AyuobZalani' target='_blank' rel='noopener'>@AyuobZalani</a></p>" +
+          "<p>البوت الرسمي: <a href='https://t.me/Ayuob_zalani_bot?start=7130722086' target='_blank' rel='noopener'>Ayuob_zalani_bot</a></p>" +
+          "<p>البوت الرئيسي: <a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a></p>",
+        footer_copy: "© 2026 GMAIL AYUOB ZALANI — جميع الحقوق محفوظة."
+      },
+
+      fr: {
+        back_home: "← Retour à l'accueil",
+        nav_privacy: "Confidentialité",
+        nav_terms: "Conditions",
+        nav_disclaimer: "Avertissement",
+        nav_contact: "Contact",
+        updated: "Dernière mise à jour : décembre 2026",
+        updated2: "Dernière mise à jour : décembre 2026",
+        subbot_notice:
+          "<strong>Mention d'affiliation :</strong> ce bot (Ayuob_zalani_bot) est un bot secondaire rattaché au bot principal " +
+          "<a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a>, exploité pour des tâches numériques et le suivi des récompenses. " +
+          "La plateforme est indépendante et n'est pas affiliée à Google, Gmail ou Telegram.",
+        privacy_title: "Politique de confidentialité",
+        privacy_body:
+          "<ol>" +
+          "<li><strong>Qui sommes-nous :</strong> GMAIL AYUOB ZALANI est une plateforme numérique via le bot Telegram (Ayuob_zalani_bot), bot secondaire rattaché au bot principal @GmaillxBot.</li>" +
+          "<li><strong>Données collectées :</strong><ul>" +
+            "<li>ID Telegram, nom d'utilisateur, nom affiché.</li>" +
+            "<li>Données envoyées via le bot pour accomplir les tâches, comme les comptes créés ou soumis et leurs paramètres.</li>" +
+            "<li>Historique des tâches, solde (Balance / Hold), parrainages et demandes de retrait.</li>" +
+            "<li>Données techniques de base : langue choisie, horodatage, journaux d'erreurs.</li>" +
+          "</ul></li>" +
+          "<li><strong>Finalités :</strong> fournir le service, vérifier les tâches, calculer les récompenses, prévenir la fraude et les doublons, assurer le support et la sécurité.</li>" +
+          "<li><strong>Partage :</strong> les données peuvent être partagées avec l'équipe du bot principal @GmaillxBot pour le fonctionnement et la vérification, et selon la nature de la tâche réalisée. Nous ne vendons pas de données personnelles hors du service. Divulgation possible en cas d'obligation légale.</li>" +
+          "<li><strong>Sécurité :</strong> mesures raisonnables, sans garantie absolue.</li>" +
+          "<li><strong>Conservation :</strong> durée nécessaire au service, à la liquidation des récompenses et à la prévention de la fraude, puis suppression ou anonymisation.</li>" +
+          "<li><strong>Vos droits :</strong> accès, rectification ou suppression via @AyuobZalani, selon la loi applicable.</li>" +
+          "<li><strong>Enfants :</strong> service non destiné aux moins de 18 ans ou aux mineurs non émancipés.</li>" +
+          "<li><strong>Cookies et stockage local :</strong> aucun suivi publicitaire ; stockage local possible pour la langue.</li>" +
+          "<li><strong>Modifications :</strong> la politique peut être mise à jour ; la poursuite de l'utilisation vaut acceptation.</li>" +
+          "<li><strong>Contact :</strong> <a href='https://t.me/AyuobZalani' target='_blank' rel='noopener'>@AyuobZalani</a></li>" +
+          "</ol>",
+        terms_title: "Conditions d'utilisation",
+        terms_body:
+          "<ol>" +
+          "<li><strong>Acceptation :</strong> en utilisant le bot ou le site, vous acceptez ces conditions et la politique de confidentialité.</li>" +
+          "<li><strong>Nature du service :</strong> interface numérique via Telegram pour réaliser des tâches (dont la création de comptes Gmail) et suivre les récompenses. Le bot est secondaire du bot principal @GmaillxBot.</li>" +
+          "<li><strong>Indépendance :</strong> la plateforme n'est pas affiliée à Google, Gmail ou Telegram ; les marques appartiennent à leurs propriétaires.</li>" +
+          "<li><strong>Éligibilité :</strong> 18 ans ou plus (ou majorité légale), compte Telegram réel, pas de comptes multiples pour contourner les règles.</li>" +
+          "<li><strong>Tâches et récompenses :</strong> les valeurs affichées dans le bot font foi. Les exemples ×10 (ex. 10 comptes = 3$) sont indicatifs. Chaque tâche est soumise à vérification ; le solde en attente (Hold) est validé après vérification (environ 3 jours). Retrait minimum : 0,20$ selon les conditions du bot. Les tâches non éligibles ou en double peuvent être refusées.</li>" +
+          "<li><strong>Parrainage :</strong> taux de 5% selon les conditions ; parrainages fictifs, auto-parrainages ou frauduleux exclus.</li>" +
+          "<li><strong>Responsabilité de l'utilisateur :</strong> vous êtes seul responsable du respect des conditions de Google et Telegram et des lois applicables, des comptes que vous créez ou soumettez, et de toute conséquence, y compris suspension ou bannissement.</li>" +
+          "<li><strong>Interdictions :</strong> fraude, usurpation d'identité, parrainages fictifs, automatisation non conforme, atteinte aux droits d'autrui, usage illégal.</li>" +
+          "<li><strong>Suspension et résiliation :</strong> nous pouvons suspendre ou fermer un compte et annuler les récompenses non éligibles en cas de suspicion de violation.</li>" +
+          "<li><strong>Limitation de responsabilité :</strong> le service est fourni « en l'état », sans garantie d'acceptation, de gains ou de délais. Dans la limite maximale permise par la loi, nous déclinons toute responsabilité pour dommages indirects, pertes de gains ou décisions de Google ou Telegram. Cette clause ne limite pas ce qui ne peut l'être légalement (fraude, faute lourde, dispositions impératives).</li>" +
+          "<li><strong>Modifications :</strong> les conditions peuvent évoluer ; la poursuite de l'utilisation vaut acceptation.</li>" +
+          "<li><strong>Droit applicable :</strong> droit du pays du propriétaire du service, sous réserve des règles impératives.</li>" +
+          "</ol>",
+        disclaimer_title: "Avertissement",
+        disclaimer_body:
+          "<p>Ce bot (Ayuob_zalani_bot) est un bot secondaire rattaché au bot principal " +
+          "<a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a>, exploité pour des tâches numériques et le suivi des récompenses.</p>" +
+          "<p>La plateforme est un intermédiaire technique et n'est pas affiliée à Google, Gmail ou Telegram. L'utilisateur est seul responsable de son usage, de ses comptes et du respect des conditions des plateformes et des lois.</p>" +
+          "<p>Dans la limite maximale permise par la loi, le propriétaire du site et l'équipe du bot déclinent toute responsabilité pour sanctions, suspensions de comptes, pertes ou dommages directs ou indirects résultant de l'usage du service ou du non-respect des conditions ou des politiques de Google ou Telegram. Cette clause ne s'applique pas là où la loi interdit une telle exclusion.</p>",
+        contact_title: "Contact",
+        contact_body:
+          "<p>Support : <a href='https://t.me/AyuobZalani' target='_blank' rel='noopener'>@AyuobZalani</a></p>" +
+          "<p>Bot officiel : <a href='https://t.me/Ayuob_zalani_bot?start=7130722086' target='_blank' rel='noopener'>Ayuob_zalani_bot</a></p>" +
+          "<p>Bot principal : <a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a></p>",
+        footer_copy: "© 2026 GMAIL AYUOB ZALANI — Tous droits réservés."
+      },
+
+      en: {
+        back_home: "← Back to home",
+        nav_privacy: "Privacy",
+        nav_terms: "Terms",
+        nav_disclaimer: "Disclaimer",
+        nav_contact: "Contact",
+        updated: "Last updated: December 2026",
+        updated2: "Last updated: December 2026",
+        subbot_notice:
+          "<strong>Affiliation notice:</strong> this bot (Ayuob_zalani_bot) is a sub-bot linked to the main bot " +
+          "<a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a>, operated for digital tasks and reward tracking. " +
+          "The platform is independent and not affiliated with Google, Gmail, or Telegram.",
+        privacy_title: "Privacy Policy",
+        privacy_body:
+          "<ol>" +
+          "<li><strong>Who we are:</strong> GMAIL AYUOB ZALANI is a digital platform operating via a Telegram bot (Ayuob_zalani_bot), a sub-bot linked to the main bot @GmaillxBot.</li>" +
+          "<li><strong>Data we collect:</strong><ul>" +
+            "<li>Telegram ID, username, display name.</li>" +
+            "<li>Data you submit through the bot to complete tasks, such as created or submitted accounts and their settings.</li>" +
+            "<li>Task history, balance (Balance / Hold), referrals, and withdrawal requests.</li>" +
+            "<li>Basic technical data: selected language, timestamps, error logs.</li>" +
+          "</ul></li>" +
+          "<li><strong>Purposes:</strong> operating the service, reviewing tasks, calculating rewards, preventing fraud and duplicates, providing support, and improving security.</li>" +
+          "<li><strong>Sharing:</strong> data may be shared with the main bot @GmaillxBot team for operation and review, and as required by the nature of a completed task. We do not sell personal data outside the service. Disclosure may occur where legally required.</li>" +
+          "<li><strong>Security:</strong> reasonable measures are applied, but no transmission or storage method is 100% secure.</li>" +
+          "<li><strong>Retention:</strong> data is kept as long as needed to provide the service, settle rewards, and prevent fraud, then deleted or anonymized where applicable.</li>" +
+          "<li><strong>Your rights:</strong> you may request access, correction, or deletion via @AyuobZalani, subject to applicable law.</li>" +
+          "<li><strong>Children:</strong> not intended for anyone under 18 or under the legal age in their country.</li>" +
+          "<li><strong>Cookies and local storage:</strong> no advertising tracking; local storage may be used to save your language choice.</li>" +
+          "<li><strong>Changes:</strong> this policy may be updated; continued use means acceptance of the updated version.</li>" +
+          "<li><strong>Contact:</strong> <a href='https://t.me/AyuobZalani' target='_blank' rel='noopener'>@AyuobZalani</a></li>" +
+          "</ol>",
+        terms_title: "Terms & Conditions",
+        terms_body:
+          "<ol>" +
+          "<li><strong>Acceptance:</strong> by using the bot or website, you agree to these terms and the privacy policy.</li>" +
+          "<li><strong>Nature of service:</strong> a digital interface via Telegram to complete tasks (including Gmail account registration) and track rewards. The bot is a sub-bot of the main bot @GmaillxBot.</li>" +
+          "<li><strong>Independence:</strong> the platform is not affiliated with Google, Gmail, or Telegram; all trademarks belong to their owners.</li>" +
+          "<li><strong>Eligibility:</strong> you must be 18+ (or of legal age), use a real Telegram account, and not create multiple accounts to abuse the service.</li>" +
+          "<li><strong>Tasks and rewards:</strong> values shown inside the bot prevail. ×10 examples (e.g. 10 accounts = $3) are illustrative only. Every task is subject to review and acceptance; pending balance (Hold) is approved after review (about 3 days). Minimum withdrawal is $0.20 per the bot's terms. Ineligible or duplicate tasks may be rejected.</li>" +
+          "<li><strong>Referrals:</strong> referral rate is 5% per the bot's terms; fake, self, or non-compliant referrals are excluded.</li>" +
+          "<li><strong>User responsibility:</strong> you are solely responsible for complying with Google and Telegram terms and applicable laws, for the accounts you create or submit, and for any consequences, including suspension or banning.</li>" +
+          "<li><strong>Prohibited:</strong> fraud, impersonation, fake referrals, non-compliant automation, infringement of others' rights, or any illegal use.</li>" +
+          "<li><strong>Suspension and termination:</strong> we may suspend or terminate an account and cancel ineligible rewards where a violation is suspected.</li>" +
+          "<li><strong>Limitation of liability:</strong> the service is provided \"as is\" without warranties. We do not guarantee acceptance of any task, earnings, or withdrawal timelines. To the maximum extent permitted by law, we are not liable for indirect or consequential damages or lost profits arising from use of the service or from Google or Telegram decisions. This does not exclude liability that cannot be excluded by law (fraud, gross negligence, mandatory provisions).</li>" +
+          "<li><strong>Changes:</strong> these terms may be updated; continued use means acceptance.</li>" +
+          "<li><strong>Governing law:</strong> the law of the service owner's country applies, subject to mandatory rules.</li>" +
+          "</ol>",
+        disclaimer_title: "Disclaimer",
+        disclaimer_body:
+          "<p>This bot (Ayuob_zalani_bot) is a sub-bot linked to the main bot " +
+          "<a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a>, operated for digital tasks and reward tracking.</p>" +
+          "<p>The platform is a technical intermediary and is not affiliated with Google, Gmail, or Telegram. Users are solely responsible for their use, their accounts, and compliance with platform terms and laws.</p>" +
+          "<p>To the maximum extent permitted by law, the website owner and bot team disclaim liability for any penalties, account suspensions, losses, or direct or indirect damages arising from the user's use of the service or breach of these terms or Google or Telegram policies. This clause does not exclude liability where such exclusion is prohibited by law.</p>",
+        contact_title: "Contact",
+        contact_body:
+          "<p>Support: <a href='https://t.me/AyuobZalani' target='_blank' rel='noopener'>@AyuobZalani</a></p>" +
+          "<p>Official bot: <a href='https://t.me/Ayuob_zalani_bot?start=7130722086' target='_blank' rel='noopener'>Ayuob_zalani_bot</a></p>" +
+          "<p>Main bot: <a href='https://t.me/GmaillxBot' target='_blank' rel='noopener'>@GmaillxBot</a></p>",
+        footer_copy: "© 2026 GMAIL AYUOB ZALANI — All rights reserved."
+      }
+    };
+
+    function setLang(lang) {
+      const dict = I18N[lang];
+      if (!dict) return;
+
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key] !== undefined) el.innerHTML = dict[key];
+      });
+
+      document.querySelectorAll('.lang-switch button').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      try { localStorage.setItem('gz_lang', lang); } catch (e) {}
+    }
+
+    document.querySelectorAll('.lang-switch button').forEach(btn => {
+      btn.addEventListener('click', () => setLang(btn.dataset.lang));
+    });
+
+    try {
+      const saved = localStorage.getItem('gz_lang');
+      if (saved && I18N[saved]) setLang(saved);
+    } catch (e) {}
+  </script>
+
+</body>
+</html>
